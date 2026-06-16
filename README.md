@@ -88,5 +88,19 @@ GAMS is explicitly optimized for free shared hosting platforms like InfinityFree
 * **Escrow Auditing**: Double-entry ledger system prevents wallet tampering.
 * **Sanitized Configurations**: Critical credentials (`app.php`, `database.php`) are strictly `.gitignore`'d. 
 
+---
+
+## ⚖️ Legal & Licensing (All Rights Reserved)
+> [!WARNING]
+> **No License Granted for Copying or Use**
+> 
+> This repository is published strictly for public viewing and portfolio representation. **You have no legal right to download, clone, fork, modify, or use this source code for any purpose.** 
+> 
+> If you wish to obtain permission to download, test, or use this software, you **must contact the author directly**. Unauthorized use or downloading constitutes copyright infringement.
+>
+> 📩 **Contact for Permissions:** [https://t.me/abel_be27](https://t.me/abel_be27)
+> 
+> Please read the [LICENSE](LICENSE) file for the full legal Terms of Use.
+
 ## 👨‍💻 Author
 **Abel Berhane**
