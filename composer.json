@@ -1,0 +1,14 @@
+{
+    "name": "gams/app",
+    "description": "GAMS Application",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "authors": [
+        {
+            "name": "Abel Berhane",
+            "email": "abel@example.com"
+        }
+    ]
+}

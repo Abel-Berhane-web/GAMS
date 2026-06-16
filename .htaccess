@@ -1,0 +1,23 @@
+RewriteEngine On
+
+# Handle InfinityFree subdirectory if needed
+# RewriteBase /
+
+# Prevent access to sensitive directories/files
+RewriteRule ^config/ - [F,L]
+RewriteRule ^core/ - [F,L]
+RewriteRule ^sql/ - [F,L]
+RewriteRule ^views/ - [F,L]
+RewriteRule ^controllers/ - [F,L]
+RewriteRule ^lang/ - [F,L]
+RewriteRule ^logs/ - [F,L]
+RewriteRule ^vendor/ - [F,L]
+RewriteRule ^\.htaccess$ - [F,L]
+RewriteRule ^composer\.(json|lock|phar)$ - [F,L]
+
+# Allow direct access to real files (CSS, JS, images, uploads)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Route everything else through index.php
+RewriteRule ^(.*)$ index.php [QSA,L]

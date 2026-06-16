@@ -1,0 +1,54 @@
+# ============================================================
+#  GAMS - .gitignore
+#  Protects sensitive files and excludes unnecessary clutter
+# ============================================================
+
+# ── Sensitive Configuration ──────────────────────────────────
+config/database.php
+config/app.php
+
+# ── User Uploads (keep folder, ignore contents) ──────────────
+uploads/*
+!uploads/.gitkeep
+
+# ── PHP Error Logs ───────────────────────────────────────────
+*.log
+error_log
+
+# ── OS Generated Files ───────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE / Editor Files ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Composer (if ever used) ──────────────────────────────────
+vendor/
+composer.lock
+
+# ── Node (if ever used) ──────────────────────────────────────
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ── Temporary / Scratch Files ────────────────────────────────
+*.tmp
+*.bak
+*.orig
+update_lang.php
+update_lang2.php
+
+# ── Environment Files ────────────────────────────────────────
+.env
+.env.local
+.env.production
